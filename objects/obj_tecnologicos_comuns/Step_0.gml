@@ -19,7 +19,7 @@ if (x < -45 && global.vida >= 1)
 }
 if (global.vida <= 0)
 {
-	room_goto(rm_inicial)
+	room_goto(rm_resultado)
 	global.vida = 5
-	global.ponto = 0
+	
 }

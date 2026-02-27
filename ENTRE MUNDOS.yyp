@@ -41,6 +41,7 @@
     {"id":{"name":"fnt_Pontos","path":"fonts/fnt_Pontos/fnt_Pontos.yy",},},
     {"id":{"name":"obj_back","path":"objects/obj_back/obj_back.yy",},},
     {"id":{"name":"obj_botao_musica","path":"objects/obj_botao_musica/obj_botao_musica.yy",},},
+    {"id":{"name":"obj_botao_resultado","path":"objects/obj_botao_resultado/obj_botao_resultado.yy",},},
     {"id":{"name":"obj_botao","path":"objects/obj_botao/obj_botao.yy",},},
     {"id":{"name":"obj_mundo","path":"objects/obj_mundo/obj_mundo.yy",},},
     {"id":{"name":"obj_musica_ativada","path":"objects/obj_musica_ativada/obj_musica_ativada.yy",},},
@@ -52,6 +53,7 @@
     {"id":{"name":"rm_inicial","path":"rooms/rm_inicial/rm_inicial.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"rm_musica","path":"rooms/rm_musica/rm_musica.yy",},},
+    {"id":{"name":"rm_resultado","path":"rooms/rm_resultado/rm_resultado.yy",},},
     {"id":{"name":"Function","path":"scripts/Function/Function.yy",},},
     {"id":{"name":"Global","path":"scripts/Global/Global.yy",},},
     {"id":{"name":"snd_botao_ani","path":"sounds/snd_botao_ani/snd_botao_ani.yy",},},
@@ -74,6 +76,7 @@
     {"roomId":{"name":"rm_inicial","path":"rooms/rm_inicial/rm_inicial.yy",},},
     {"roomId":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"roomId":{"name":"rm_musica","path":"rooms/rm_musica/rm_musica.yy",},},
+    {"roomId":{"name":"rm_resultado","path":"rooms/rm_resultado/rm_resultado.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

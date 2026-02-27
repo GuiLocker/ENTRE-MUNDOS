@@ -1,0 +1,12 @@
+draw_self()
+draw_set_font(fnt_Play)
+draw_set_colour(c_white)
+draw_set_halign(fa_center)
+draw_set_valign(fa_middle)
+draw_text_ext(x, y, "LEGAL", 30, 200)
+
+draw_set_font(fnt_Pontos)
+draw_set_colour(c_lime)
+draw_set_halign(fa_center)
+draw_set_valign(fa_middle)
+draw_text_ext(x, y - 120, "Você Fez: " +string(global.ponto) + " Pontos", 45, 165)
