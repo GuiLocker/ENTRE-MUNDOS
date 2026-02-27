@@ -1,0 +1,1 @@
+global.dificuldade += 1
